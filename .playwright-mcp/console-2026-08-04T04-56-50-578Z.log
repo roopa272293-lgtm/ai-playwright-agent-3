@@ -1,0 +1,8 @@
+[     950ms] [WARNING] Error with Feature-Policy header: Unrecognized feature: 'notifications'. @ :0
+[     950ms] [WARNING] Error with Feature-Policy header: Unrecognized feature: 'push'. @ :0
+[     950ms] [WARNING] Error with Feature-Policy header: Unrecognized feature: 'speaker'. @ :0
+[     950ms] [WARNING] Error with Feature-Policy header: Unrecognized feature: 'vibrate'. @ :0
+[  825727ms] [WARNING] Error with Feature-Policy header: Unrecognized feature: 'notifications'. @ :0
+[  825727ms] [WARNING] Error with Feature-Policy header: Unrecognized feature: 'push'. @ :0
+[  825727ms] [WARNING] Error with Feature-Policy header: Unrecognized feature: 'speaker'. @ :0
+[  825727ms] [WARNING] Error with Feature-Policy header: Unrecognized feature: 'vibrate'. @ :0

@@ -1,0 +1,209 @@
+- generic [active] [ref=f7e1]:
+  - link "Skip to main content" [ref=f7e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - banner [ref=f7e3]:
+    - link [ref=f7e6] [cursor=pointer]:
+      - /url: https://www.gov.uk/
+      - img "GOV.UK" [ref=f7e7]
+  - region "Service information" [ref=f7e20]:
+    - generic [ref=f7e22]:
+      - link "Plan and manage roadworks" [ref=f7e24] [cursor=pointer]:
+        - /url: /dashboard
+      - navigation "Menu" [ref=f7e25]:
+        - list [ref=f7e26]:
+          - listitem [ref=f7e27]:
+            - link [ref=f7e28] [cursor=pointer]:
+              - /url: /
+              - strong [ref=f7e29]: Home
+          - listitem [ref=f7e30]:
+            - link "Works" [ref=f7e31] [cursor=pointer]:
+              - /url: /applications-and-works/permit-applications?start_application_submission_date=04/08/2025
+          - listitem [ref=f7e32]:
+            - link "Inspections" [ref=f7e33] [cursor=pointer]:
+              - /url: /inspections/list?start_date_logged=04/08/2025
+          - listitem [ref=f7e34]:
+            - link "FPN" [ref=f7e35] [cursor=pointer]:
+              - /url: /fixed-penalty-notices/list?issue_date_from=04/08/2025
+          - listitem [ref=f7e36]:
+            - link "Reinstatements" [ref=f7e37] [cursor=pointer]:
+              - /url: /registered-reinstatements?registration_date_from=04/08/2025
+          - listitem [ref=f7e38]:
+            - link "Comments" [ref=f7e39] [cursor=pointer]:
+              - /url: /comments/list?date_created_from=04/08/2025
+          - listitem [ref=f7e40]:
+            - link "S81" [ref=f7e41] [cursor=pointer]:
+              - /url: /section-81s/list?issue_date_from=04/08/2025
+          - listitem [ref=f7e42]:
+            - link "S74" [ref=f7e43] [cursor=pointer]:
+              - /url: /section-74s/list?issue_date_from=04/08/2025
+          - listitem [ref=f7e44]:
+            - link "S58" [ref=f7e45] [cursor=pointer]:
+              - /url: /section-58s/list?start_date_from=04/08/2025
+          - listitem [ref=f7e46]:
+            - link "Non-compliance" [ref=f7e47] [cursor=pointer]:
+              - /url: /non-compliances/list?non_compliance_date_created_from=04/08/2025
+          - listitem [ref=f7e48]:
+            - link "Map" [ref=f7e49] [cursor=pointer]:
+              - /url: /map-search
+  - generic [ref=f7e50]:
+    - paragraph [ref=f7e52]:
+      - generic [ref=f7e53]: "Warning:"
+      - strong [ref=f7e55]: "Note:"
+      - text: This environment is for testing purposes only. To plan and manage live roadworks, you must use the live service.
+    - paragraph [ref=f7e57]:
+      - strong [ref=f7e58]: BETA
+      - generic [ref=f7e59]:
+        - strong [ref=f7e60]: SANDBOX
+        - generic [ref=f7e61]:
+          - text: This is a new service - your
+          - link "feedback" [ref=f7e62] [cursor=pointer]:
+            - /url: /feedback
+          - text: will help us to improve it.
+    - paragraph [ref=f7e67]:
+      - link "sscillycounciluser@gmail.com" [ref=f7e68] [cursor=pointer]:
+        - /url: /user/c3NjaWxseWNvdW5jaWx1c2VyQGdtYWlsLmNvbQ==?sourcePage=%2Fdashboard
+      - link "(Sign out)" [ref=f7e69] [cursor=pointer]:
+        - /url: /logout
+    - main [ref=f7e70]:
+      - generic [ref=f7e71]:
+        - region [ref=f7e72]:
+          - heading "Important" [level=2] [ref=f7e74]
+          - paragraph [ref=f7e76]:
+            - link "View details" [ref=f7e77] [cursor=pointer]:
+              - /url: https://department-for-transport-streetmanager.github.io/street-manager-docs/articles/updates-to-street-manager
+            - text: of updates that have been introduced to Street Manager.
+        - generic [ref=f7e78]:
+          - generic [ref=f7e79]:
+            - heading "COUNCIL OF THE ISLES OF SCILLY" [level=1] [ref=f7e80]
+            - paragraph [ref=f7e82]:
+              - strong [ref=f7e83]: "Geographical areas:"
+              - text: None applied
+              - link "Change geographical areas" [ref=f7e84] [cursor=pointer]:
+                - /url: /geographical-areas/apply
+                - text: Change
+          - paragraph [ref=f7e86]:
+            - link "View map" [ref=f7e87] [cursor=pointer]:
+              - /url: /map-search
+        - generic [ref=f7e92]:
+          - generic [ref=f7e94]:
+            - generic [ref=f7e95]: Look up by works reference
+            - searchbox "Look up by works reference" [ref=f7e96]
+          - button "Search" [ref=f7e97] [cursor=pointer]
+        - generic [ref=f7e98]:
+          - generic [ref=f7e99]:
+            - heading [level=2] [ref=f7e100]:
+              - link "Applications and works" [ref=f7e101] [cursor=pointer]:
+                - /url: /applications-and-works/permit-applications?start_application_submission_date=04/08/2025
+            - paragraph [ref=f7e102]: Manage your applications and works
+            - link "View and manage Duration challenges" [ref=f7e103] [cursor=pointer]:
+              - /url: /duration-challenges/permit-applications
+          - generic [ref=f7e104]:
+            - heading [level=2] [ref=f7e105]:
+              - link "Work lists" [ref=f7e106] [cursor=pointer]:
+                - /url: /work-lists
+            - paragraph [ref=f7e107]: View and manage work lists
+          - generic [ref=f7e108]:
+            - heading [level=2] [ref=f7e109]:
+              - link "Fixed penalty notices (FPN)" [ref=f7e110] [cursor=pointer]:
+                - /url: /fixed-penalty-notices/list?issue_date_from=04/08/2025
+            - paragraph [ref=f7e111]: View and manage FPNs
+          - generic [ref=f7e112]:
+            - heading [level=2] [ref=f7e113]:
+              - link "Inspections" [ref=f7e114] [cursor=pointer]:
+                - /url: /inspections/list?start_date_logged=04/08/2025
+            - paragraph [ref=f7e115]: View scheduled and logged inspections
+          - generic [ref=f7e116]:
+            - heading [level=2] [ref=f7e117]:
+              - link "Non-compliances" [ref=f7e118] [cursor=pointer]:
+                - /url: /non-compliances/list?non_compliance_date_created_from=04/08/2025
+            - paragraph [ref=f7e119]: View and manage safety and quality Non-compliances. Previously known as defects
+          - generic [ref=f7e120]:
+            - heading [level=2] [ref=f7e121]:
+              - link "Comments" [ref=f7e122] [cursor=pointer]:
+                - /url: /comments/list?date_created_from=04/08/2025
+            - paragraph [ref=f7e123]: Review and respond to outstanding comments
+          - generic [ref=f7e124]:
+            - heading [level=2] [ref=f7e125]:
+              - link "Registered reinstatements" [ref=f7e126] [cursor=pointer]:
+                - /url: /registered-reinstatements?registration_date_from=04/08/2025
+            - paragraph [ref=f7e127]: View and manage reinstatements
+            - link "Reinstatement management" [ref=f7e128] [cursor=pointer]:
+              - /url: /expiring-interim-reinstatements?registration_date_from=04/08/2025&end_date_from=04/08/2026&end_date_to=04/09/2026
+          - generic [ref=f7e129]:
+            - heading [level=2] [ref=f7e130]:
+              - link "Forward plans" [ref=f7e131] [cursor=pointer]:
+                - /url: /applications-and-works/forward-plans?work_start_date_from=04/08/2025&forward_plan_status=raised
+            - paragraph [ref=f7e132]: View, manage and progress forward plans
+          - generic [ref=f7e133]:
+            - heading [level=2] [ref=f7e134]:
+              - link "Section 74 overrun warnings" [ref=f7e135] [cursor=pointer]:
+                - /url: /section-74s/list?issue_date_from=04/08/2025
+            - paragraph [ref=f7e136]: View and manage overrun warnings for Section 74s
+          - generic [ref=f7e137]:
+            - heading [level=2] [ref=f7e138]:
+              - link "Section 58 - restricted works" [ref=f7e139] [cursor=pointer]:
+                - /url: /section-58s/list?start_date_from=04/08/2025
+            - paragraph [ref=f7e140]: View and manage Section 58s
+            - link "Add a proposed Section 58" [ref=f7e141] [cursor=pointer]:
+              - /url: /add-section-58/map
+          - generic [ref=f7e142]:
+            - heading [level=2] [ref=f7e143]:
+              - link "Material classification" [ref=f7e144] [cursor=pointer]:
+                - /url: /hazardous-material-classifications/list
+            - paragraph [ref=f7e145]: View and manage material classification
+            - link "Add material classification" [ref=f7e146] [cursor=pointer]:
+              - /url: /material-classification/map
+            - link "View material classification via map" [ref=f7e147] [cursor=pointer]:
+              - /url: /material-classification-search
+          - generic [ref=f7e148]:
+            - heading [level=2] [ref=f7e149]:
+              - link "Fees reporting" [ref=f7e150] [cursor=pointer]:
+                - /url: /fee-reporting/type
+            - paragraph [ref=f7e151]: Create and download reports on chargeable activities
+          - generic [ref=f7e152]:
+            - heading [level=2] [ref=f7e153]:
+              - link "Section 81 and Unattributed works" [ref=f7e154] [cursor=pointer]:
+                - /url: /section-81s/list?issue_date_from=04/08/2025
+            - paragraph [ref=f7e155]: View and manage Section 81s and Unattributed works
+            - link "Issue Section 81 or Unattributed works" [ref=f7e156] [cursor=pointer]:
+              - /url: /issue-section-81/map
+          - generic [ref=f7e157]:
+            - heading [level=2] [ref=f7e158]:
+              - link "Add activity to map" [ref=f7e159] [cursor=pointer]:
+                - /url: /add-activity
+            - paragraph [ref=f7e160]: Add events and highway licences on your network to map, including events, sections 50 and 58, skips and scaffolding
+          - generic [ref=f7e161]:
+            - heading [level=2] [ref=f7e162]:
+              - link "Interested parties" [ref=f7e163] [cursor=pointer]:
+                - /url: /interested-party-permits?start_application_submission_date=04/08/2025
+            - paragraph [ref=f7e164]: View and manage interested party application and works
+        - heading "CSV Exports" [level=2] [ref=f7e165]
+        - generic [ref=f7e167]:
+          - heading [level=2] [ref=f7e168]:
+            - link "View CSV Exports" [ref=f7e169] [cursor=pointer]:
+              - /url: /csv-exports
+          - paragraph [ref=f7e170]: View all your requested exports
+  - contentinfo [ref=f7e171]:
+    - generic [ref=f7e183]:
+      - generic [ref=f7e184]:
+        - heading "Support links" [level=2] [ref=f7e185]
+        - list [ref=f7e186]:
+          - listitem [ref=f7e187]:
+            - link "Accessibility statement" [ref=f7e188] [cursor=pointer]:
+              - /url: /accessibility
+          - listitem [ref=f7e189]:
+            - link "Cookies" [ref=f7e190] [cursor=pointer]:
+              - /url: /cookies
+          - listitem [ref=f7e191]:
+            - link "Terms and conditions" [ref=f7e192] [cursor=pointer]:
+              - /url: https://department-for-transport-StreetManager.github.io/street-manager-docs/terms
+          - listitem [ref=f7e193]:
+            - link "Feedback" [ref=f7e194] [cursor=pointer]:
+              - /url: /feedback
+        - generic [ref=f7e197]:
+          - text: All content is available under the
+          - link "Open Government Licence v3.0" [ref=f7e198] [cursor=pointer]:
+            - /url: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
+          - text: ", except where otherwise stated"
+      - link "© Crown copyright" [ref=f7e200] [cursor=pointer]:
+        - /url: https://www.nationalarchives.gov.uk/information-management/re-using-public-sector-information/uk-government-licensing-framework/crown-copyright/

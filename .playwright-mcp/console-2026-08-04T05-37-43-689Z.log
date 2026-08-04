@@ -1,0 +1,4 @@
+[     745ms] [WARNING] Error with Feature-Policy header: Unrecognized feature: 'notifications'. @ :0
+[     745ms] [WARNING] Error with Feature-Policy header: Unrecognized feature: 'push'. @ :0
+[     745ms] [WARNING] Error with Feature-Policy header: Unrecognized feature: 'speaker'. @ :0
+[     745ms] [WARNING] Error with Feature-Policy header: Unrecognized feature: 'vibrate'. @ :0
